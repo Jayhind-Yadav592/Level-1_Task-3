@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="counter-container">
+        <div class="header">
+            <h1>Counter App</h1>
+            <p>Simple DOM Manipulation Demo</p>
+        </div>
+
+        <div class="counter-display">
+            <div class="counter-label">Current Count</div>
+            <div class="counter-value" id="counterValue">0</div>
+            <div class="dots" id="dots"></div>
+        </div>
+
+        <div class="controls">
+            <button class="control-btn btn-decrement" id="decrementBtn">
+                <span class="btn-icon">−</span>
+                <span class="btn-text">Decrement</span>
+            </button>
+            <button class="control-btn btn-reset" id="resetBtn">
+                <span class="btn-icon">↻</span>
+                <span class="btn-text">Reset</span>
+            </button>
+            <button class="control-btn btn-increment" id="incrementBtn">
+                <span class="btn-icon">+</span>
+                <span class="btn-text">Increment</span>
+            </button>
+        </div>
+
+        <div class="quick-actions">
+            <button class="quick-btn" id="add5Btn">+5</button>
+            <button class="quick-btn" id="add10Btn">+10</button>
+        </div>
+
+        <div class="stats">
+            <h3>Statistics</h3>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-value" id="currentValue">0</div>
+                    <div class="stat-label">Current Value</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="totalActions">0</div>
+                    <div class="stat-label">Total Actions</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="history" id="historySection">
+            <div class="history-header">
+                <h3>Action History</h3>
+                <button class="clear-btn" id="clearHistoryBtn">Clear</button>
+            </div>
+            <div class="history-list" id="historyList"></div>
+        </div>
+
+        <div class="info">Counter cannot go below zero</div>
+    </div>
+
+  <script src="script.js"></script>
+        
+</body>
+</html>
